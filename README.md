@@ -11,8 +11,8 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=VIEWS&color=2a2a2a&style=for-the-badge" alt="views"/>
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&color=2a2a2a&labelColor=0a0a0a" alt="followers"/>
+  <img src="https://komarev.com/ghpvc/?username=thandapanda15&label=VIEWS&color=2a2a2a&style=for-the-badge" alt="views"/>
+  <img src="https://img.shields.io/github/followers/thandapaanda15?style=for-the-badge&logo=github&color=2a2a2a&labelColor=0a0a0a" alt="followers"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
