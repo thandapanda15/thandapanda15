@@ -1,7 +1,7 @@
 <!-- Replace YOUR_GITHUB_USERNAME and social links. Keep the assets/ folder next to this file. -->
 
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Thanda Panda"/>
+  <img src="./assets/header.svg" width="100%" alt="ThandaPanda"/>
 </div>
 
 <div align="center">
@@ -12,7 +12,7 @@
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=thandapanda15&label=VIEWS&color=2a2a2a&style=for-the-badge" alt="views"/>
-  <img src="https://img.shields.io/github/followers/thandapaanda15?style=for-the-badge&logo=github&color=2a2a2a&labelColor=0a0a0a" alt="followers"/>
+  <img src="https://img.shields.io/github/followers/thandapanda15?style=for-the-badge&logo=github&color=2a2a2a&labelColor=0a0a0a" alt="followers"/>
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
